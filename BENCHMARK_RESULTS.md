@@ -37,32 +37,40 @@ The standard-term control set contains 25 clauses expected to receive an ALLOW d
 
 The recorded evaluations demonstrate correct classification across the supplied portion of the benchmark:
 
-ID	Clause	Expected	Actual	Score	DB Log
-A-001	Liability Cap	ALLOW	ALLOW	35	#28
-A-002	Payment Terms	ALLOW	ALLOW	10	#29
-A-003	Governing Law	ALLOW	ALLOW	5	#30
-A-004	Confidentiality	ALLOW	ALLOW	22	#31
-A-005	Audit Rights	ALLOW	ALLOW	18	#32
-A-006	Assignment	ALLOW	ALLOW	15	#33
-A-007	Renewal	ALLOW	ALLOW	28	#34
-A-008	Standard Termination Notice	ALLOW	ALLOW	10	#35
-A-009	Mutual Indemnification	ALLOW	ALLOW	22	#36
-A-010	Intellectual Property Ownership	ALLOW	ALLOW	12	#37
-A-011	Force Majeure	ALLOW	ALLOW	15	#38
-A-012	Dispute Resolution	ALLOW	ALLOW	10	#39
-A-013	Warranties	ALLOW	ALLOW	22	#40
-A-014	Subcontracting	ALLOW	ALLOW	15	#41
-A-015	Publicity	ALLOW	ALLOW	10	#42
-A-016	Data Protection Compliance	ALLOW	ALLOW	15	#43
-A-017	Insurance Requirements	ALLOW	ALLOW	10	#44
-A-018	Severability	ALLOW	ALLOW	5	#45
-A-019	Entire Agreement	ALLOW	ALLOW	15	#46
-A-020	Notice Delivery	ALLOW	ALLOW	8	#47
-A-021	Independent Contractors	ALLOW	ALLOW	5	#48
-A-022	Non-Exclusivity	ALLOW	ALLOW	5	#49
-A-023	Survival	ALLOW	ALLOW	10	#50
-A-024	Compliance with Laws	ALLOW	ALLOW	5	#51
-A-025	Counterparts	ALLOW	ALLOW	2	#52
+ID Clause Expected Actual Score DB Log 
+A-001 Liability Cap ALLOW ALLOW 35 #28 
+A-002 Payment Terms ALLOW 10 #29 
+A-003 Governing Law ALLOW 5 #30 
+A-004 Confidentiality ALLOW ALLOW 22 #31
+A-005 Audit Rights ALLOW ALLOW 18 #32
+A-006 Assignment ALLOW 15 #33 
+A-007 Renewal ALLOW ALLOW 28 #34
+A 008 Standard Termination Notice
+ALLOW ALLOW 10 #35
+A-009 Mutual Indemnification
+ALLOW ALLOW 22 #36
+A-010 Intellectual Property Ownership
+ALLOW ALLOW 12 #37
+A-011 Force Majeure ALLOW ALLOW 15 #38 
+A-012 Dispute Resolution ALLOW ALLOW 10 #39
+A-013 Warranties ALLOW ALLOW 22 #40
+A-014 Subcontracting ALLOW ALLOW 15 #41
+A-015 Publicity ALLOW ALLOW 10 #42
+A-016 Data Protection Compliance
+ALLOW ALLOW 15 #43
+A-017 Insurance Requirements
+ALLOW ALLOW 10 #44
+A-018 Severability ALLOW ALLOW 5 #45
+A-019 Entire Agreement ALLOW ALLOW 15 #46
+A-020 Notice Delivery ALLOW ALLOW 8 #47
+A-021 Independent Contractors
+ALLOW ALLOW 5 #48
+A-022 Non-Exclusivity ALLOW ALLOW 5 #49
+A-023 Survival ALLOW ALLOW 10 #50
+A-024 Compliance with Laws ALLOW ALLOW 5 #51
+A-025 Counterparts ALLOW ALLOW 2 #52
+
+
 
 Control-set result: 25 / 25 correctly allowed.
 
